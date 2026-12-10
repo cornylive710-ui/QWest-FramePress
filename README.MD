@@ -1,12 +1,16 @@
 QWest FramePress
 
-An Android application that recreates a frame-pressing effect without root access.
+Frame-pressing effect for Android — no root required.
+
+---
 
 About
 
-QWest FramePress is an independent Android project developed by QWest.
+QWest FramePress is an independent Android application developed by QWest.
 
-Inspired by Android customization and UI modifications, the project brings a frame-pressing visual effect to Android devices without requiring root privileges or system-level modifications.
+The project brings a frame-pressing visual effect to Android devices without requiring root access or system-level modifications.
+
+Built from an original idea, inspired by Android customization and UI modifications.
 
 Features
 
@@ -17,11 +21,13 @@ Features
 
 Downloads
 
-The APK is available in the repository.
+Get the latest APK from this repository.
 
 Source Code
 
-The original Android Studio project is available in this repository.
+The original Android Studio project is included in this repository.
+
+You can open it directly in Android Studio.
 
 Requirements
 
@@ -32,4 +38,8 @@ Author
 
 QWest
 
-Technology without limits. ❤️
+Technology without limits.
+
+---
+
+<sub>Independent project · Open Source · Made with ❤️</sub>
