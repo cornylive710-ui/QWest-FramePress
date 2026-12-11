@@ -1,4 +1,4 @@
-QWest FramePress — v1.0.0
+QWest FramePress
 
 The first public release is here!
 
